@@ -493,13 +493,14 @@ body.show-case #case-view { display: block; }
   <div class="wrap">
     <span class="eyebrow">Case Study</span>
     <h1>CareerMe</h1>
+    <p><strong> Team Members:</strong> Barry Wu and Ezio Sun </p>
 
-    <p>CareerMe is a course project designed for the youth employment application process and status, with a focus on students transitioning from post secondary to the workplace at the University of Toronto St. George campus as part of Information Design Studio II: How to Design.</p>
+    <p>CareerMe is a course project designed for the youth employment application process and status, with a focus on students transitioning from post secondary to the workplace at the University of Toronto St. George campus as part of INF352 Information Design Studio II: How to Design.</p>
     <p><strong>Professor:</strong> Olivier St-Cyr</p>
 
     <div class="hook-box">
       <span class="eyebrow">The Problem</span>
-      <p>Ever applied to a job that fits your skills and talents, only to never hear back? CareerMe is a mobile app that allows students to track status during their job application process.</p>
+      <p>Ever applied to a job that fits your skills and talents, only to never hear back? CareerMe is a mobile app that allows students to track their job application status during the application process.</p>
     </div>
 
     <div class="meta-grid">
@@ -510,11 +511,13 @@ body.show-case #case-view { display: block; }
           <li>conducted primary research through interviews interview questionaires and surveys</li>
           <li>analyzed data from primary research</li>
           <li>created a persona, empathy map</li>
+	 <li>sketched the mobile app screens</li>
+	<li>created lofi, medium fi and hifi app screens</li>
         </ul>
       </div>
 
       <div class="meta-card">
-        <span class="eyebrow">Stack & Environment</span>
+        <span class="eyebrow">Technology Stack</span>
         <h3>Software Tools</h3>
         <ul class="clean-list">
           <li>Figma</li>
@@ -522,6 +525,7 @@ body.show-case #case-view { display: block; }
 	  <li>Microsoft 365</li>
 	  <li>Github</li>
 	  <li>Base44</li>
+	  <li> HTML, CSS and Javascript</li>
         </ul>
       </div>
     </div>
@@ -530,7 +534,7 @@ body.show-case #case-view { display: block; }
     <div class="process-bar" aria-label="Design process steps">
       <a href="#step-1" class="process-step">
         <span class="step-num">1</span>
-        <strong>Description & Research</strong>
+        <strong>Description and Research</strong>
       </a>
       <a href="#step-2" class="process-step">
         <span class="step-num">2</span>
@@ -542,7 +546,7 @@ body.show-case #case-view { display: block; }
       </a>
       <a href="#step-4" class="process-step">
         <span class="step-num">4</span>
-        <strong>Prototypes & Evaluation</strong>
+        <strong>Prototypes and Evaluation</strong>
       </a>
       <a href="#step-5" class="process-step">
         <span class="step-num">5</span>
@@ -553,52 +557,162 @@ body.show-case #case-view { display: block; }
     <!-- STAGE 1 -->
     <section id="step-1" class="stage">
       <span class="eyebrow">Step 01 of 05</span>
-      <h2>Project Description & Research (Secondary and Primary)</h2>
+      <h2>Project Description and Research (Primary and Secondary)</h2>
       <p class="stage-lead">Key Message: Understanding how University of Toronto St. George students track applications and cope with silence after applying.</p>
 
-      <div class="two-col">
-        <div class="info-card">
-          <h3>Secondary Research</h3>
-          <ul class="clean-list">
-            <li>Reviewed post-secondary career transition challenges and existing application-tracking tools.</li>
-            <li>Identified gaps around visibility into application progress and status updates.</li>
-          </ul>
-        </div>
-        <div class="info-card">
+<div class="info-card">
           <h3>Primary Research</h3>
           <ul class="clean-list">
-            <li>Conducted interviews, interview questionnaires, and surveys with students.</li>
+	<li>Conducted interviews, interview questionnaires, and surveys with students.</li>
             <li>Captured how students keep track of roles, follow-ups, and unanswered applications.</li>
           </ul>
         </div>
-      </div>
 
-      <p class="next-bridge"><span>Next →</span> Synthesizing primary research findings into clear student patterns and artifacts.</p>
+<style>
+  .photo-row {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .photo-row img {
+    width: calc(50% - 6px);
+    height: auto;
+    max-height: 80vh;
+    object-fit: contain;
+    cursor: pointer;
+    border-radius: 6px;
+  }
+
+  dialog.lightbox {
+    border: none;
+    border-radius: 8px;
+    padding: 0;
+    background: transparent;
+    max-width: 90vw;
+    max-height: 90vh;
+  }
+
+  dialog.lightbox::backdrop {
+    background: rgba(0, 0, 0, 0.8);
+  }
+
+  dialog.lightbox img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 90vw;
+    max-height: 90vh;
+    object-fit: contain;
+    border-radius: 8px;
+  }
+</style>
+
+</style>
+
+<div class="photo-row">
+  <img src="photo-1.png" alt="Interview Results" onclick="openLightbox(this.src, this.alt)" />
+  <img src="photo-2.png" alt="Survey Results" onclick="openLightbox(this.src, this.alt)" />
+</div>
+
+<dialog class="lightbox" id="photoLightbox" onclick="this.close()">
+  <img id="lightboxImg" src="" alt="" />
+</dialog>
+
+<script>
+  function openLightbox(src, alt) {
+    const dialog = document.getElementById("photoLightbox");
+    const img = document.getElementById("lightboxImg");
+    img.src = src;
+    img.alt = alt;
+    dialog.showModal();
+  }
+</script>
+
+<div class="two-col">
+        <div class="info-card">
+          <h3>Interviews</h3>
+          <ul class="clean-list">
+            <li>10 interview questions</li>
+            <li>10 participants (random students at student commons)</li>
+	    <li> Duration: 10 -15 minutes</li>
+	    <li>Tool: Handwritten notes, then typed </li>
+          </ul>
+        </div>
+<div class="info-card">
+          <h4>Surveys</h4>
+          <ul class="clean-list">
+            <li>8 survey questions</li>
+            <li>27 participants </li>
+	    <li> Duration: 5 -10 minutes</li>
+	    <li>Tool: Google Surveys </li>
+          </ul>
+        </div>
+
+              </div>
+
+<div class="info-card">
+          <h3>Secondary Research</h3>
+          <ul class="clean-list">
+	<li>Reviewed post-secondary career transition challenges and existing application-tracking tools.</li>
+            <li>Identified gaps around visibility into application progress and status updates.</li>
+          </ul>
+        </div>
+
+      <p class="next-bridge"><span>Next →</span> Deducing from primary research findings into student job application patterns and artifacts.</p>
     </section>
 
     <!-- STAGE 2 -->
     <section id="step-2" class="stage">
       <span class="eyebrow">Step 02 of 05</span>
       <h2>Research Analysis</h2>
-      <p class="stage-lead">Key Message: Translating interview, questionnaire, and survey insights into a persona and empathy map.</p>
+      <p class="stage-lead">Key Message: Translating one on one interview questionnaire and survey insights into a persona and empathy map.</p>
 
       <div class="callout">
-        <strong>Core Synthesis Artifacts:</strong>
+        <strong>Core Primary Research Artifacts:</strong>
         <ul class="clean-list" style="margin-top:8px;">
-          <li><strong>Persona:</strong> Represents a University of Toronto St. George student transitioning from post-secondary education to the workplace.</li>
-          <li><strong>Empathy Map:</strong> Highlights what students say, think, do, and feel when tracking applications and waiting for responses.</li>
-        </ul>
+          
+                 </ul>
       </div>
 
-      <div class="artifact">
-        <div class="artifact-visual">
-          <strong>[Insert Persona & Empathy Map Artifact]</strong>
-          <span>Add your CareerMe persona and empathy map visuals here to show how student findings shaped the app.</span>
+      <div class="">
+        <div class="">
+          <style>
+  .single-photo {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 80vh;
+  margin: 0 auto;
+  object-fit: contain;
+  cursor: pointer;
+  border-radius: 6px;
+}
+  }
+</style>
+
+<img
+  class="single-photo"
+  src="empathy.png"
+  alt="Single picture"
+  onclick="openLightbox(this.src, this.alt)"
+/>
+<p></p>
+<p><strong>Empathy Map:</strong> The four boxes bring together what we heard during the interviews and what Alex may be thinking or feeling.</li></p>
+<img
+  class="single-photo"
+  src="persona.png"
+  alt="Single picture"
+  onclick="openLightbox(this.src, this.alt)"
+/>
+<p></p>
+<p><strong>Persona:</strong> Represents a University of Toronto St. George student, Alex, who is a careful applicant.</p>
+
         </div>
-        <div class="artifact-caption">
-          <strong>Takeaway:</strong> A centralized mobile status tracker helps students stay organized when responses are delayed or missing.
-        </div>
-      </div>
+              </div>
 
       <p class="next-bridge"><span>Next →</span> Using research insights and empathy mapping to shape mobile app concepts.</p>
     </section>
