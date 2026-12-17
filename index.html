@@ -753,8 +753,20 @@ body.show-case #case-view { display: block; }
 />
 <p></p>
 <p><strong>Affinity Diagram:</strong> All of the information collected from interview and survey results. </p>
-<li>10 interview participants </li>
-<li>27 survey participants</li>
+<p> <strong> Interview Participants:</strong></p>
+<li>Application Status: 7/10 interview participants</li>
+<li>Requirements and fit: 5/10 interview participants</li>
+<li>Trust in postings: 8/10 interview participants</li>
+<li>Personal networks: 5/10 interview participants</li>
+<li>Application effort: 3/10 interview participants </li>
+<li>Job relevance: 4/10 interview participants </li>
+<p></p>
+<p> <strong> Survey Participants:</strong></p>
+<li>Looking for part time work: 21/27 survey participants</li>
+<li>Search channels: Indeed: 20/27 survey participants</li>
+<li> Decision factors: Pay: 16/27 survey participants</li>
+<li>Difficulties: Skills match: 15/27 survey participants</li>
+<li>Desired support: Clearer salary and job requirement information: 15/27 survey participants</li>
 
         </div>
               </div>
@@ -795,7 +807,270 @@ body.show-case #case-view { display: block; }
           </ul>
         </div>
 
-              </div>
+            </div>
+
+<p><strong>Additional information collected from interview participants:</strong></p>
+
+<style>
+  .photo-row-1,
+  .photo-row-2 {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+    row-gap: 12px !important;
+    width: 100% !important;
+    max-width: 100vw !important;
+    margin: 0 auto !important;
+    padding: 8px 2% !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+  }
+
+  .photo-row-1 > *,
+  .photo-row-1 .photo-slot,
+  .photo-row-2 > *,
+  .photo-row-2 .photo-slot {
+    flex: 0 0 32% !important;
+    width: 32% !important;
+    max-width: 32% !important;
+    min-width: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+    align-items: flex-start !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+  }
+
+  .photo-row-1 img,
+  .photo-row-1 .photo-slot img,
+  .photo-row-2 img,
+  .photo-row-2 .photo-slot img {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 140px !important;
+    max-height: 140px !important;
+    margin: 0 auto !important;
+    object-fit: contain !important;
+    object-position: bottom center !important;
+    cursor: pointer;
+    border-radius: 6px;
+  }
+
+  .photo-row-1 .photo-slot p,
+  .photo-row-1 .photo-caption,
+  .photo-row-2 .photo-slot p,
+  .photo-row-2 .photo-caption {
+    margin: 6px 0 0 0 !important;
+    font-size: 14px !important;
+    line-height: 1.4 !important;
+    width: 100% !important;
+    text-align: left !important;
+  }
+
+  .photo-row-1 ul,
+  .photo-row-1 ol,
+  .photo-row-1 .photo-slot ul,
+  .photo-row-1 .photo-slot ol,
+  .photo-row-2 ul,
+  .photo-row-2 ol,
+  .photo-row-2 .photo-slot ul,
+  .photo-row-2 .photo-slot ol {
+    display: block !important;
+    list-style: none !important;
+    margin: 6px 0 0 0 !important;
+    padding: 0 !important;
+    font-size: 14px !important;
+    line-height: 1.4 !important;
+    width: 100% !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+  }
+
+  .photo-row-1 li,
+  .photo-row-1 .photo-slot li,
+  .photo-row-2 li,
+  .photo-row-2 .photo-slot li {
+    position: relative !important;
+    display: block !important;
+    margin: 0 0 3px 0 !important;
+    padding-left: 16px !important;
+    text-align: left !important;
+  }
+
+  .photo-row-1 ul li::before,
+  .photo-row-1 .photo-slot ul li::before,
+  .photo-row-2 ul li::before,
+  .photo-row-2 .photo-slot ul li::before {
+    content: "•" !important;
+    position: absolute !important;
+    left: 2px !important;
+    top: 0 !important;
+    font-weight: bold !important;
+  }
+
+  dialog.lightbox {
+    margin: auto;
+    border: none;
+    border-radius: 8px;
+    padding: 0;
+    background: transparent;
+    max-width: 90vw;
+    max-height: 90vh;
+  }
+
+  dialog.lightbox::backdrop {
+    background: rgba(0, 0, 0, 0.8);
+  }
+
+  dialog.lightbox img {
+    display: block;
+    width: auto !important;
+    height: auto !important;
+    max-width: 90vw !important;
+    max-height: 90vh !important;
+    margin: 0 auto;
+    object-fit: contain;
+    border-radius: 8px;
+  }
+</style>
+
+
+
+<div class="photo-row-2">
+  <div class="photo-slot">
+    <img src="image7.png" alt="Job Posting" onclick="openLightbox(this.src, this.alt)" />
+    <p class="photo-caption"> Difficulty finding enough information about the job posting: </p>
+<ul>
+<li> Unclear/excess requirements: 5/10</li>
+<li>No response/feedback: 4/10 </li>
+<li> Skills/interest match: 2/10</li>
+<li> Time consuming applications: 2/10</li>
+</ul>
+  </div>
+
+  <div class="photo-slot">
+    <img src="image8.png" alt="Information Priorities" onclick="openLightbox(this.src, this.alt)" />
+    <p class="photo-caption">Information priorities from job posting descriptions:</p>
+<ul>
+<li> Pay: 6/10</li>
+<li> Flexibility: 4/10 </li>
+<li> Location: 4/10</li>
+<li> Growth/Training: 3/10</li>
+</ul>
+  </div>
+
+  <div class="photo-slot">
+    <img src="image9.png" alt="Where Participants Find Jobs" onclick="openLightbox(this.src, this.alt)" />
+    <p class="photo-caption">Where participants find job postings:</p>
+<p></p>
+<ul>
+<li>Company sites: 5/10 </li>
+<li> LinkedIn: 4/10</li>
+<li>University portals: 4/10 </li>
+<li>Job fairs: 3/10 </li>
+</ul>
+  </div>
+
+  <div class="photo-slot">
+    <img src="image10.png" alt="Frustrations From Interview Participants" onclick="openLightbox(this.src, this.alt)" />
+    <p class="photo-caption">Frustrations noted from interview participants:</p>
+<ul>
+<li>Not hearing back after applying: 3/10 </li>
+<li> Entry level jobs asking for experience: 2/10</li>
+<li>Unclear eligibility: 1/10 </li>
+<li>Editing resumes for different jobs: 1/10 </li>
+</ul>
+  </div>
+
+  <div class="photo-slot">
+    <img src="interview_themes.png" alt="Interview Themes" onclick="openLightbox(this.src, this.alt)" />
+    <p class="photo-caption">Common occurring themes across all interview participants:</p>
+<ul>
+<li> Ghosting: 7/10</li>
+<li> Job requirements: 5/10</li>
+<li> Skills match: 4/10</li>
+<li> Employer information: 2/10</li>
+</ul>
+  </div>
+
+  </div>
+
+
+<p><strong>Additional information collected from survey participants:</strong></p>
+
+<div class="photo-row-1">
+  <div class="photo-slot">
+    <img src="image1.png" alt="Jobs" onclick="openLightbox(this.src, this.alt)" />
+    <p class="photo-caption">Types of jobs survey respondents have looked in the past:</p>
+<ul>
+<li> Part time: 21/27</li>
+<li>Full time: 9/27 </li>
+<li> Internship or co-op positions: 11/27</li>
+<li> Summer or seasonal - 6/27</li>
+</ul>
+  </div>
+
+  <div class="photo-slot">
+    <img src="image2.png" alt="Opportunities" onclick="openLightbox(this.src, this.alt)" />
+    <p class="photo-caption">Where survey participants look for job opportunities:</p>
+<ul>
+<li> Indeed: 20/27</li>
+<li> Social media: 10/27 </li>
+<li> Company career websites: 9/27</li>
+<li> University or college career portal: 9/27</li>
+</ul>
+  </div>
+
+  <div class="photo-slot">
+    <img src="image3.png" alt="Information" onclick="openLightbox(this.src, this.alt)" />
+    <p class="photo-caption">Information that matters to survey participants:</p>
+<ul>
+<li>Location: 17/27 </li>
+<li> Salary or hourly pay: 16/27</li>
+<li> working hours and flexibility 12/27 </li>
+<li>Required skills and experience: 10/27 </li>
+</ul>
+  </div>
+
+  <div class="photo-slot">
+    <img src="image4.png" alt="Difficulties" onclick="openLightbox(this.src, this.alt)" />
+    <p class="photo-caption">Difficulties experienced while looking for jobs:</p>
+<ul>
+<li> Finding jobs that match skills: 15/27</li>
+<li> Job postings asking too much: 13/27</li>
+<li> Not knowing about a job posting requirements: 9/27 </li>
+<li> Unclear salary or job requirements: 8/27 </li>
+</ul>
+  </div>
+
+  <div class="photo-slot">
+    <img src="image5.png" alt="Current Status" onclick="openLightbox(this.src, this.alt)" />
+    <p class="photo-caption">Current status of applications:</p>
+<ul>
+<li> Rarely: 12/27</li>
+<li> Sometimes: 9/27</li>
+<li> Often: 3/27</li>
+<li> Always: 3/27</li>
+</ul>
+  </div>
+
+  <div class="photo-slot">
+    <img src="image6.png" alt="Support" onclick="openLightbox(this.src, this.alt)" />
+    <p class="photo-caption">Information or support would be useful during job search:</p>
+<ul>
+<li> Clearer salary and job information: 15/27</li>
+<li>More information about employer and job posting: 14/27 </li>
+<li> Help identifying jobs that match experience: 14/27</li>
+<li>Resume and cover letter guidance: 8/27</li>
+</ul>
+  </div>
+</div>
+
+
+
 
       <p class="next-bridge"><span>Next →</span> Using research insights and empathy mapping to shape mobile app concepts.</p>
     </section>
