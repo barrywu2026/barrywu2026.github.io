@@ -570,23 +570,42 @@ body.show-case #case-view { display: block; }
 
 <style>
   .photo-row {
-    display: flex;
-    gap: 12px;
-    width: 100%;
-    max-width: 100%;
-    box-sizing: border-box;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+    padding: 20px 8% !important;
+    box-sizing: border-box !important;
   }
 
-  .photo-row img {
-    width: calc(50% - 6px);
-    height: auto;
-    max-height: 80vh;
-    object-fit: contain;
+  .photo-slot {
+    flex: 0 0 45% !important;
+    width: 45% !important;
+    min-width: 0 !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    box-sizing: border-box !important;
+  }
+
+  .photo-row img,
+  .photo-slot img {
+    display: block !important;
+    width: auto !important;
+    max-width: 100% !important;
+    height: 140px !important;
+    max-height: 80vh !important;
+    margin: 0 auto !important;
+    object-fit: contain !important;
     cursor: pointer;
     border-radius: 6px;
   }
 
+  
   dialog.lightbox {
+    margin: auto;
     border: none;
     border-radius: 8px;
     padding: 0;
@@ -601,20 +620,19 @@ body.show-case #case-view { display: block; }
 
   dialog.lightbox img {
     display: block;
-    width: auto;
-    height: auto;
-    max-width: 90vw;
-    max-height: 90vh;
+    width: auto !important;
+    height: auto !important;
+    max-width: 90vw !important;
+    max-height: 90vh !important;
+    margin: 0 auto;
     object-fit: contain;
     border-radius: 8px;
   }
 </style>
 
-</style>
-
 <div class="photo-row">
-  <img src="photo-1.png" alt="Interview Results" onclick="openLightbox(this.src, this.alt)" />
-  <img src="photo-2.png" alt="Survey Results" onclick="openLightbox(this.src, this.alt)" />
+  <img src="photo-1.png" alt="Interview " onclick="openLightbox(this.src, this.alt)" />
+  <img src="photo-2.png" alt="Survey " onclick="openLightbox(this.src, this.alt)" />
 </div>
 
 <dialog class="lightbox" id="photoLightbox" onclick="this.close()">
@@ -696,22 +714,87 @@ body.show-case #case-view { display: block; }
 
 <img
   class="single-photo"
-  src="empathy.png"
-  alt="Single picture"
+  src="persona.png"
+  alt="Final Persona"
   onclick="openLightbox(this.src, this.alt)"
 />
 <p></p>
-<p><strong>Empathy Map:</strong> The four boxes bring together what we heard during the interviews and what Alex may be thinking or feeling.</li></p>
+<p><strong>Final Persona:</strong> Represents a University of Toronto St. George student, Alex, who is a careful applicant.</li> </p>
+
+<div class="info-card">
+            <ul class="clean-list">
+            <li>20 year old, 2nd year university student </li>
+            <li>Looking for part time and internship</li>
+	    <li> Searches through CLNx, Linkedin and company sites</li>
+	    <li>Careful student applicant, checks employer </li>
+          </ul>
+        </div>
+
 <img
   class="single-photo"
-  src="persona.png"
+  src="empathy.png"
+  alt="Empathy"
+  onclick="openLightbox(this.src, this.alt)"
+/>
+<p></p>
+<p><strong>Empathy:</strong> What Alex Says, Thinks, Does and Feels.</p>
+<ul>
+  <li><strong>Says:</strong> High experience required, referrals help, unclear rejections.</li>
+  <li><strong>Thinks:</strong> Do I qualify? Is it still open? Was it read?</li>
+  <li><strong>Does:</strong> Searches portals/sites, checks reviews, tailors resumes.</li>
+  <li><strong>Feels:</strong> Unsure, discouraged, frustrated by silence.</li>
+</ul>
+
+<img
+  class="single-photo"
+  src="affinity.png"
   alt="Single picture"
   onclick="openLightbox(this.src, this.alt)"
 />
 <p></p>
-<p><strong>Persona:</strong> Represents a University of Toronto St. George student, Alex, who is a careful applicant.</p>
+<p><strong>Affinity Diagram:</strong> All of the information collected from interview and survey results. </p>
+<li>10 interview participants </li>
+<li>27 survey participants</li>
 
         </div>
+              </div>
+
+<div class="photo-row">
+  <img src="interviews.png" alt="Interview " onclick="openLightbox(this.src, this.alt)" />
+  <img src="surveys.png" alt="Survey " onclick="openLightbox(this.src, this.alt)" />
+</div>
+<div class="two-col">
+        <div class="info-card">
+          <h3>Interviews</h3>
+          <ul class="clean-list">
+  <li>Total interview participants: 10</li>
+  <li>Unemployed students: 7/10 (70.0%)</li>
+  <li>Employed students: 3/10 (30.0%)</li>
+  <li>Used LinkedIn: 4/10 (40.0%)</li>
+  <li>Little or no status updates: 7/10 (70.0%)</li>
+  <li>Unclear job postings: 5/10 (50.0%)</li>
+  <li>Lack of posting details (4/10 neutral): 5/10 (50.0% / 40.0%)</li>
+  <li>Prioritized pay: 6/10 (60.0%)</li>
+  <li>Prioritized location: 4/10 (40.0%)</li>
+  <li>Prioritized training/growth: 3/10 (30.0%)</li>
+</ul>   
+        </div>
+<div class="info-card">
+          <h4>Surveys</h4>
+          <ul class="clean-list">
+           <li> Total survey participants: 27 </li>
+  <li>University students: 22/27 (81.5%)</li>
+  <li>Seeking part-time work: 21/27 (77.8%)</li>
+  <li>Used Indeed: 20/27 (74.1%)</li>
+  <li>Difficulty finding suitable work: 15/27 (55.6%)</li>
+  <li>Little or no employer response: 14/27 (51.9%)</li>
+  <li>Excessive experience requirements: 13/27 (48.1%)</li>
+  <li>Want clearer salary and requirements: 15/27 (55.6%)</li>
+  <li>Want job-matching help: 14/27 (51.9%)</li>
+  <li>Want more employer/posting details: 14/27 (51.9%)</li>
+          </ul>
+        </div>
+
               </div>
 
       <p class="next-bridge"><span>Next →</span> Using research insights and empathy mapping to shape mobile app concepts.</p>
@@ -721,11 +804,11 @@ body.show-case #case-view { display: block; }
     <section id="step-3" class="stage">
       <span class="eyebrow">Step 03 of 05</span>
       <h2>Ideation</h2>
-      <p class="stage-lead">Key Message: Exploring ways for students to log, view, and track job application statuses on mobile.</p>
+      <p class="stage-lead">Key Message: Exploring ways for students to log, view, and track job application statuses through an app.</p>
 
       <ul class="clean-list">
-        <li>Sketched mobile flows for viewing active applications and checking status changes at a glance.</li>
-        <li>Focused information hierarchy on clarity so students don’t lose track of where they applied.</li>
+        <li>Sketched lo-fidelity flows for viewing active applications and checking status changes at a glance.</li>
+        <li>Focused information hierarchy on clarity so students don't lose track of where they applied.</li>
       </ul>
 
       <div class="artifact">
